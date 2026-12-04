@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet Acmad R. Sultan and learn about his interests, the people he cares about, and his goals." />
+  <title>Getting to Know Me | Acmad R. Sultan</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="home">
+    <p class="eyebrow">MY PERSONAL PORTFOLIO</p>
+    <h1>Getting to Know Me</h1>
+    <p>A little about my life, my people, and the things I enjoy.</p>
+  </header>
+
+  <nav class="topnav" aria-label="Main navigation">
+    <a href="#who-am-i">Who Am I?</a>
+    <a href="#family">My Family</a>
+    <a href="#friends">My Friends</a>
+    <a href="#interests">My Interests</a>
+    <a class="nav-right" href="#dreams">My Dreams</a>
+  </nav>
+
+  <main class="row">
+    <div class="leftcolumn">
+      <section class="card" id="who-am-i">
+        <h2>WHO AM I?</h2>
+        
+        <div class="fakeimg story-art"><img src="mad2.jpg" alt="A photo of Acmad R. Sultan" /><strong>ACMAD R. SULTAN</strong></div>
+        <p class="lead">Hi, I’m Acmad R. Sultan. I’m 18 years old.</p>
+        <p>I love my friends and my family, and I enjoy playing and competing in basketball. This website is a little introduction to the people and interests that are important in my life.</p>
+      </section>
+
+      <section class="card" id="family">
+        <h2>MY FAMILY</h2>
+        
+        <div class="fakeimg family-art"><img src="family.jpg" alt="A photo of Acmad's family" /></div>
+        <p>My family is an important part of my life. I love them and appreciate having them by my side. The time and support we share make family special to me.</p>
+      </section>
+
+      <section class="card" id="friends">
+        <h2>MY FRIENDS</h2>
+        
+        <div class="fakeimg friends-art"><img src="friends.jpg" alt="A photo of Acmad with friends" /></div>
+        <p>I love my friends and enjoy having them as part of my life. Spending time together and sharing everyday moments helps make good memories. I’m grateful for the people I can laugh and enjoy life with.</p>
+      </section>
+
+      <section class="card" id="other-circle">
+        <h2>MY OTHER CIRCLE</h2>
+        
+        <p>My life also includes relatives, classmates, and other people I meet along the way. Each person can bring a different perspective, encouragement, or lesson. I value the connections I build with the people around me.</p>
+      </section>
+
+      <section class="card" id="interests">
+        <h2>HOBBIES &amp; OTHER ACTIVITIES</h2>
+        
+        <p>Basketball is one of my favorite activities. I enjoy playing, competing, and doing my best on the court. The energy of a game and the challenge of competition are what make it fun for me.</p>
+      </section>
+
+      <section class="card" id="dreams">
+        <h2>MY DREAMS &amp; AMBITIONS</h2>
+        
+        <p>I want to keep learning, growing, and working toward a bright future. I also hope to keep improving at basketball and give my best to the goals I take on. I’ll keep moving forward one step at a time.</p>
+      </section>
+
+      <section class="card" id="lessons">
+        <h2>LESSONS LEARNED FROM TERM 2</h2>
+        
+        <p>During Term 2, I learned how HTML organizes webpage content, how CSS styles and arranges it, and how JavaScript can add interactivity. Putting the three together showed me how a webpage can be both useful and personal. I also learned that planning, checking details, and making a page responsive are important parts of web development.</p>
+      </section>
+    </div>
+
+    <aside class="rightcolumn">
+      <section class="card" aria-labelledby="about-card-title">
+        <h2 id="about-card-title">A LITTLE ABOUT ME</h2>
+        <div class="fakeimg about-art"><img src="mad1.jpg" alt="A profile photo of Acmad R. Sultan" /></div>
+        <p><strong>Name:</strong> Acmad R. Sultan</p>
+        <p><strong>Age:</strong> 18</p>
+        <p><strong>Favorite activity:</strong> Playing and competing in basketball</p>
+      </section>
+
+      <section class="card">
+        <h2>MY FAVORITE GAME</h2>
+        
+        <p>Take five shots and see how many you can score!</p>
+        <div class="quiz free-throw-game" aria-labelledby="game-title">
+          <p class="quiz-count" id="shot-count">Shots: 0 of 5</p>
+          <h3 id="game-title">Ready to shoot?</h3>
+          <div class="hoop" aria-hidden="true"><span>🏀</span></div>
+          <p class="game-score" aria-live="polite">Score: <strong id="game-score">0</strong></p>
+          <p class="quiz-feedback" id="game-feedback" aria-live="polite">Aim for the hoop and take your first shot!</p>
+          <button class="next-question" id="shoot-button" type="button">Shoot!</button>
+          <button class="next-question" id="reset-game" type="button" hidden>Play again</button>
+        </div>
+      </section>
+
+      <section class="card basketball-note">
+        <h2>ON THE COURT</h2>
+        <p>Play hard. Compete. Enjoy the game.</p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <h2>Thanks for getting to know me!</h2>
+    <p>Made by Acmad R. Sultan · <span id="year"></span></p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
